@@ -1,0 +1,99 @@
+Programming :
+
+Data Types : 
+int : integer : 1,2,3,4,5,6..... : 4 bytes : emp_id : 101
+varchar(0-65535) : for variable length text
+decimal(10,2) : for precision : salary : float, double
+date : date : yyyy-mm--dd
+datetime : timestamp 
+Boolean : tinyint : 1byte : true/false
+
+
+Constraints : 
+Table level constraints 
+Column level constraints 
+
+Primary Key : only one in one table : by default not null
+Foreign Key :
+Unique Key : multiple column in one table 
+Not Null :
+Default :
+Check : Conditions 
+
+Keyword : where : condition
+
+
+Operators :
+
+Functions :
+
+Conditional Statement :
+switch case
+if else
+looping
+
+Functional Programming :
+C
+
+Procedural Programming :
+
+Object Oriented Programming :
+C++,  Java,  Python
+
+Scripting Programming :
+Python , PHP, JavaScript
+
+variable : used to store value in memory location 
+@variable_name
+
+databases list :
+show databases ;
+
+create database mdb;   : this will create new database
+
+use mdb;
+select database();
+ 
+
+Special Operators :
+Between
+Like
+In
+Is null
+
+as : alias name
+
+Aggregate  Function :
+sum()
+max()
+min()
+count() : total number of rows
+avg()
+std()
+
+Date and time functions :
+
+now() : this function returns the current date and time as a timestamp , typically in the format "YYYY-MM-DD HH-MM-SS". it provides both and the precise time at which the function is executed withing the query.
+
+Curdate() : this function returns only the current date , without the time component . the output format is typically 'YYYY-MM-DD' when used in a string context.
+
+year() : extracts the year part from a date or datetime value.
+
+monthname() : extract the full year part from a date or datetime value.
+
+dayoweek() : extract the weekday index for a given date.
+
+date_add() :
+
+date_sub() :
+
+date_diff() :
+
+group by 
+
+orderby :
+
+ascending : asc
+descending : desc
+
+
